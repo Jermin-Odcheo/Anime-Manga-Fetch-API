@@ -20,9 +20,9 @@
 }
 
 .page-btn {
-    background: white;
+    background: var(--bg-strip);
     border: 2px solid var(--border-color);
-    color: var(--text-color);
+    color: var(--text-highlight);
     padding: 0.5rem 0.8rem;
     border-radius: 8px;
     cursor: pointer;
@@ -36,7 +36,7 @@
 }
 
 .page-btn:hover:not(:disabled) {
-    border-color: var(--accent-color);
+    border-color: var(--primary-color);
     transform: translateY(-1px);
     box-shadow: var(--shadow);
 }
@@ -49,7 +49,7 @@
 .page-btn--active {
     background: var(--primary-color);
     border-color: var(--primary-color);
-    color: white;
+    color: var(--text-on-brand);
 }
 
 .page-btn--nav {
@@ -58,7 +58,7 @@
 
 .page-ellipsis {
     padding: 0.5rem 0.35rem;
-    color: var(--text-light);
+    color: var(--text-muted);
     font-weight: 700;
     display: inline-flex;
     align-items: center;
@@ -67,7 +67,7 @@
 .pagination-info {
     text-align: center;
     margin-top: 0.75rem;
-    color: var(--text-light);
+    color: var(--text-muted);
     font-weight: 600;
 }
 
@@ -87,4 +87,3 @@
         display: inline-flex;
     }
 }
-
