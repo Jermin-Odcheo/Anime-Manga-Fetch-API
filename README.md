@@ -5,18 +5,20 @@ A clean, modern web application that fetches and displays anime and manga data u
 ## 📂 File Structure
 
 ```
-activity_2_dom/
+Anime-Manga-Fetch-API/
 ├── index.html          # Main HTML file (single page)
 ├── css/
-│   └── unified-styles.css
+│   ├── styles.css      # Main styles
+│   └── pagination.css  # Pagination styles
 ├── js/
 │   ├── anime-api.js    # Anime API calls
 │   ├── manga-api.js    # Manga API calls
+│   ├── pagination.js   # Pagination logic
 │   └── app.js          # Main app logic, search & filter
-└── images/
+└── README.md
 ```
 
-**Total: 1 HTML file + 3 JavaScript files**
+**Total: 1 HTML file + 4 JavaScript files + 2 CSS files**
 
 ## 🎯 Features
 
@@ -60,7 +62,12 @@ activity_2_dom/
 - Fetches top manga
 - Transforms manga data
 
-### 3. app.js
+### 3. pagination.js
+- Handles pagination logic
+- Page navigation controls
+- Displays items per page
+
+### 4. app.js
 - Main application logic
 - Search and filter functionality
 - DOM manipulation and rendering
@@ -170,7 +177,7 @@ Educational project. All anime/manga data belongs to respective copyright holder
 
 ---
 
-**Last Updated:** February 19, 2026  
+**Last Updated:** February 27, 2026  
 **Status:** ✅ Complete and Clean  
-**Files:** 1 HTML + 3 JavaScript (Clean & Organized)
+**Files:** 1 HTML + 4 JavaScript + 2 CSS (Clean & Organized)
 
