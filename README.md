@@ -1,5 +1,4 @@
-# Media Archives - Anime & Manga
-
+# [Media Archives - Anime & Manga](https://anime-manga-fetch-api.vercel.app/)
 A clean, modern web application that fetches and displays anime and manga data using the Jikan API.
 
 ## 📂 File Structure
